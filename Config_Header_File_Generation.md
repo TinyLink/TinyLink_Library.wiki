@@ -181,6 +181,13 @@
 |3061|Grove Relay|Relay|Grove_Relay|  
 |3062|USB Microphone For Raspberry Pi|Voice|Voice_USB|  
 |3063|Grove - LCD RGB Backlight|Display|Grove_LCD_RGB|  
+|3064|Grove DC Motor|Motor|Grove_DC_Motor|  
+|3065|Grove Finger Clip Heart Rate Sensor|Heart_Rate|Grove_Finger_Clip_Heart_Rate|  
+|3066|Grove GSR Sensor|Skin_Current|Grove_GSR|  
+|3067|Grove Chainable RGB LED|Bulb|Grove_Chainable_RGB_Bulb|  
+|3068|Grove-Mini I2C Motor Driver|Car|Grove_Car|  
+|3069|Grove Red LED|LED|Grove_LED|  
+|3070|Grove Servo|Servo|Grove_Servo|  
 
 # Platform
 
