@@ -116,7 +116,7 @@
 |3007|Grove Single Axis Analog Gyro|Gyro|Grove_Gyro_Single|  
 |3008|Grove 3-Axis Digital Gyro|Gyro|Grove_Gyro3|  
 |3009|Grove 4-Digit Display|Display|Grove_Digital_Display|  
-|3010|TL_WN725N Wireless network adapter|WiFi|WiFi_USB|  
+|3010|USB WiFi Adapter|WiFi|WiFi_USB|  
 |3011|Grove Air Quality sensor v1.3|Air_Quality|Grove_Air_Quality|  
 |3012|Grove Alcohol Sensor|Alcohol|Grove_Alcohol|  
 |3013|Grove 80cm Infrared Proximity Sensor|Infrared_Proximity|Infrared_Proximity|  
