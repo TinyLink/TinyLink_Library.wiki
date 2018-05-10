@@ -45,12 +45,12 @@
 |1002|Arduino Uno|Time|Arduino_Time|  
 |1002|Arduino Uno|Timer|Arduino_Timer|  
 |1002|Arduino Uno|LED|Arduino_LED|  
-|1003|Raspberry Pi 2|Serial|RPI_Serial|  
-|1003|Raspberry Pi 2|Time|RPI_Time|  
-|1003|Raspberry Pi 2|Timer|RPI_Timer|  
-|1003|Raspberry Pi 2|Audio|RPI_Audio|  
-|1003|Raspberry Pi 2|Storage|RPI_SD|  
-|1003|Raspberry Pi 2|Wire|RPI_Wire|  
+|1003|Raspberry Pi|Serial|RPI_Serial|  
+|1003|Raspberry Pi|Time|RPI_Time|  
+|1003|Raspberry Pi|Timer|RPI_Timer|  
+|1003|Raspberry Pi|Audio|RPI_Audio|  
+|1003|Raspberry Pi|Storage|RPI_SD|  
+|1003|Raspberry Pi|Wire|RPI_Wire|  
 |1004|BeagleBone Green|Serial|BBB_Serial|  
 |1004|BeagleBone Green|Time|BBB_Time|  
 |1004|BeagleBone Green|Timer|BBB_Timer|  
@@ -202,5 +202,5 @@
 |1004|BeagleBone Green|3|  
 |1005|BeagleBone Black|3|  
 |1006|BeagleBone Green Wireless|3|  
-|1003|Raspberry Pi 2|4|  
+|1003|Raspberry Pi|4|  
 |1011|Tiny BLE|5|  
