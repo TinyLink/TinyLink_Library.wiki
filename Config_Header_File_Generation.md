@@ -173,7 +173,7 @@
 |3053|Grove HCHO Sensor|HCHO|Grove_HCHO|  
 |3054|Soil Moisture Analog Sensor|Soil_Humidity|Soil_Moisture_Analog|  
 |3055|MG811 CO2 Gas Sensor|CO2|MG811|  
-|3056|Grove Moisture Sensor|Soil_Humidity|Soil_Humidity|  
+|3056|Grove Moisture Sensor|Soil_Humidity|Grove_Moisture|  
 |3057|Pimoroni Unicorn HAT|LED|LED_Matrix|  
 |3058|Adafruit DotStar Digital LED Strip - White 60 LED - Per Meter - WHITE|LED|LED_Strip|  
 |3059|Pixie - 3W Chainable Smart LED Pixel|LED|LED_Pixel|  
